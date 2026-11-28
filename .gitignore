@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.conda/
+
+# Datasets & large model files (اتركها إذا لا تريد رفع الداتا سيت أو الأوزان الكبيرة على Git)
+dataset/
+data/
+*.h5
+*.hdf5
+*.keras
+*.zip
+*.rar
+
+# Windows system files
+Thumbs.db
+Desktop.ini
